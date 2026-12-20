@@ -1,0 +1,22 @@
+[
+  {
+    "name": "ArkUI overview",
+    "url": "https://developer.huawei.com/consumer/en/doc/harmonyos-guides/arkui-overview",
+    "reason": "Start with the declarative model for a state-driven list."
+  },
+  {
+    "name": "ArkTS",
+    "url": "https://developer.huawei.com/consumer/en/arkts/",
+    "reason": "Learn typed component state before moving data into a shared model."
+  },
+  {
+    "name": "OpenHarmony UI engine",
+    "url": "https://github.com/openharmony/arkui_ace_engine",
+    "reason": "Trace a layout issue in implementation code after isolating it in a small page."
+  },
+  {
+    "name": "Samples",
+    "url": "https://github.com/openharmony/applications_app_samples",
+    "reason": "Compare sample manifests and target SDKs before importing an example."
+  }
+]
